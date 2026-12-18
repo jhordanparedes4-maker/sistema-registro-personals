@@ -34,13 +34,7 @@ class PersonaView {
                 fila.appendChild(celda);
             });
 
-            const celdaAccion = document.createElement("td");
-            const boton = document.createElement("button");
-
            
-
-            celdaAccion.appendChild(boton);
-            fila.appendChild(celdaAccion);
 
             this.lista.appendChild(fila);
 
