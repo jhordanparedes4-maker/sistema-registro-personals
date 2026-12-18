@@ -71,3 +71,6 @@ class PersonaController {
 const modelo = new PersonaModel();
 const vista = new PersonaView();
 const controlador = new PersonaController(modelo, vista);
+
+// Mostrar registros guardados
+vista.mostrarPersonas(modelo.obtenerPersonas());
