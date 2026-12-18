@@ -37,9 +37,7 @@ class PersonaView {
             const celdaAccion = document.createElement("td");
             const boton = document.createElement("button");
 
-            boton.textContent = "Eliminar";
-            boton.className = "eliminar";
-            boton.dataset.index = index;
+           
 
             celdaAccion.appendChild(boton);
             fila.appendChild(celdaAccion);
