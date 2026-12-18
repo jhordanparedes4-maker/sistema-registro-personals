@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro Personal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <div>
+                <h1>Registro Personal</h1>
+                <p>Sistema de gestión de datos personales</p>
+            </div>
+        </header>
+
+        <main>
+            <section class="formulario">
+                <h2>Registrar persona</h2>
+
+                <form id="formRegistro">
+
+                    <div class="campo">
+                        <label>Nombres y apellidos</label>
+                        <input type="text" id="nombre" required
+                        placeholder="Ingrese nombre completo">
+                    </div>
+
+                    <div class="campo">
+                        <label>Ciudad</label>
+                        <input type="text" id="ciudad" required
+                        placeholder="Ingrese ciudad">
+                    </div>
+
+                    <div class="campo">
+                        <label>Teléfono</label>
+                        <input type="tel" id="telefono" required
+                        placeholder="Ingrese teléfono">
+                    </div>
+
+                    <div class="campo">
+                        <label>Sexo</label>
+                        <select id="sexo" required>
+                            <option value="">Seleccione</option>
+                            <option value="Masculino">Masculino</option>
+                            <option value="Femenino">Femenino</option>
+                            <option value="Otro">Otro</option>
+                        </select>
+                    </div>
+
+                    <div class="campo">
+                        <label>Correo electrónico</label>
+                        <input type="email" id="email" required
+                        placeholder="ejemplo@gmail.com">
+                    </div>
+
+                    <div class="campo">
+                        <label>Fecha de nacimiento</label>
+                        <input type="date" id="fechaNacimiento" required>
+                    </div>
+
+                    <div class="campo">
+                        <label>Salario ($)</label>
+                        <input type="number" id="salario" min="0"
+                        step="0.01" required placeholder="0.00">
+                    </div>
+
+                    <div class="campo">
+                        <label>Profesión</label>
+                        <input type="text" id="profesion" required
+                        placeholder="Ingrese profesión">
+                    </div>
+
+                    <button type="submit">Registrar persona</button>
+
+                </form>
+            </section>
+
+            <section class="tabla">
+                <h2>Personas registradas</h2>
+
+                <div class="tabla-contenedor">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Nombre</th>
+                                <th>Ciudad</th>
+                                <th>Teléfono</th>
+                                <th>Sexo</th>
+                                <th>Email</th>
+                                <th>Fecha nacimiento</th>
+                                <th>Salario</th>
+                                <th>Profesión</th>
+                                <th>Acción</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="listaPersonas">
+                        </tbody>
+                    </table>
+                </div>
+
+                <p id="mensajeVacio">No hay personas registradas.</p>
+            </section>
+        </main>
+
+    </div>
+
+    <script src="model.js"></script>
+    <script src="view.js"></script>
+    <script src="controller.js"></script>
+
+</body>
+</html>

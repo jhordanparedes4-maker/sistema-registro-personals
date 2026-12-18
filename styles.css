@@ -1,0 +1,161 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f4f7;
+    color: #333;
+}
+
+.container {
+    width: 92%;
+    max-width: 1200px;
+    margin: 35px auto;
+}
+
+header {
+    background: #243b53;
+    color: white;
+    padding: 25px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+}
+
+header h1 {
+    font-size: 27px;
+    margin-bottom: 6px;
+}
+
+header p {
+    color: #d5dfeb;
+    font-size: 14px;
+}
+
+.formulario, .tabla {
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+h2 {
+    font-size: 20px;
+    margin-bottom: 20px;
+    color: #243b53;
+}
+
+#formRegistro {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.campo label {
+    font-size: 14px;
+    font-weight: bold;
+    color: #444;
+}
+
+.campo input, .campo select {
+    padding: 11px;
+    border: 1px solid #d5dce5;
+    border-radius: 5px;
+    font-size: 14px;
+    outline: none;
+    background: white;
+}
+
+.campo input:focus, .campo select:focus {
+    border-color: #476b91;
+}
+
+button {
+    background: #294866;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+#formRegistro button {
+    grid-column: span 2;
+}
+
+button:hover {
+    background: #1d354c;
+}
+
+.tabla-contenedor {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 950px;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #e5e8ec;
+    font-size: 13px;
+}
+
+th {
+    background: #f3f5f8;
+    color: #34495e;
+}
+
+td {
+    color: #555;
+}
+
+.eliminar {
+    background: #b94b4b;
+    padding: 7px 10px;
+}
+
+.eliminar:hover {
+    background: #963737;
+}
+
+#mensajeVacio {
+    text-align: center;
+    color: #888;
+    padding: 18px;
+    font-size: 14px;
+}
+
+@media (max-width: 650px) {
+    .container {
+        width: 95%;
+        margin: 15px auto;
+    }
+
+    #formRegistro {
+        grid-template-columns: 1fr;
+    }
+
+    #formRegistro button {
+        grid-column: span 1;
+    }
+
+    .formulario, .tabla {
+        padding: 17px;
+    }
+}
